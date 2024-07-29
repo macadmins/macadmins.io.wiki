@@ -60,6 +60,7 @@
     - [iMazing Profile Editor](/macadmins/macadmins.io/wiki/Vendor-Free-Tools#imazing-profile-editor)
     - [Mac Evaluation Utility (MEU)](/macadmins/macadmins.io/wiki/Vendor-Free-Tools#mac-evaluation-utility--meu-)
     - [Mactracker](/macadmins/macadmins.io/wiki/Vendor-Free-Tools#mactracker)
+    - [RapidAPI for Mac](/macadmins/macadmins.io/wiki/Vendor-Free-Tools#rapidapi-for-mac-formerly-paw)
     - [Suspicious Package](/macadmins/macadmins.io/wiki/Vendor-Free-Tools#suspicious-package)
   - [Vendor Paid Tools](/macadmins/macadmins.io/wiki/Vendor-Paid-Tools)
     - [Jamf Composer](/macadmins/macadmins.io/wiki/Vendor-Paid-Tools#jamf-composer)

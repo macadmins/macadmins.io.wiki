@@ -1,3 +1,6 @@
 - [Home](/macadmins/macadmins.io/wiki)
-- [Macadmin-Tools](/macadmins/macadmins.io/wiki/Macadmin-Tools)
-  - [Official-MAOS-Applications](/macadmins/macadmins.io/wiki/Official-MAOS-Applications)
+- [Macadmin Tools](/macadmins/macadmins.io/wiki/Macadmin-Tools)
+  - [Official MAOS Applications](/macadmins/macadmins.io/wiki/Official-MAOS-Applications)
+  - [Open Source Tools](/macadmins.io/wiki/Open-Source-Tools)
+  - [Vendor Free Tools](/macadmins.io/wiki/Vendor-Free-Tools)
+  - [Vendor Paid Tools](/macadmins.io/wiki/Vendor-Paid-Tools)

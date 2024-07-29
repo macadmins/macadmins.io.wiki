@@ -20,6 +20,12 @@ get info
 - **Tags:** endpoint-utility, system-audit
 - **URL:** https://mactracker.ca/
 
+### Octory
+The perfect Mac companion
+- **MacAdmins Slack Channel:** #octory
+- **Tags:** zero-touch, endpoint-utility, user-interaction
+- **URL:** https://octory.io/
+
 ### RapidAPI for Mac (formerly Paw)
 The most advanced API tool for Mac
 - **Tags:** api-client

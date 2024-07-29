@@ -20,6 +20,11 @@ get info
 - **Tags:** endpoint-utility, system-audit
 - **URL:** https://mactracker.ca/
 
+### RapidAPI for Mac (formerly Paw)
+The most advanced API tool for Mac
+- **Tags:** api-client
+- **URL:** https://paw.cloud/
+
 ### Suspicious Package
 An Application for Inspecting macOS Installer Packages
 - **Tags:** pkg-audit

@@ -21,6 +21,7 @@
     - [erase-install](/macadmins/macadmins.io/wiki/Open-Source-Tools#erase-install)
     - [Fleet](/macadmins/macadmins.io/wiki/Open-Source-Tools#fleet)
     - [Hello-IT](/macadmins/macadmins.io/wiki/Open-Source-Tools#hello-it)
+    - [Homebrew](/macadmins/macadmins.io/wiki/Open-Source-Tools#homebrew)
     - [IBM Notifier](/macadmins/macadmins.io/wiki/Open-Source-Tools#ibm-notifier)
     - [Icons](/macadmins/macadmins.io/wiki/Open-Source-Tools#icons)
     - [Installomator](/macadmins/macadmins.io/wiki/Open-Source-Tools#installomator)

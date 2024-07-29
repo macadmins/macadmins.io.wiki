@@ -30,7 +30,7 @@
     - [MLAPS](/macadmins/macadmins.io/wiki/Open-Source-Tools#mlaps---macos-local-admin-password-solution)
     - [Mac@IBM Enrollment Helper](/macadmins/macadmins.io/wiki/Open-Source-Tools#mac-ibm-enrollment-helper)
     - [macLAPS](/macadmins/macadmins.io/wiki/Open-Source-Tools#maclaps)
-    - [macOS Security Compliance Project](/macadmins/macadmins.io/wiki/Open-Source-Tools#macos-security-compliance-project)
+    - [macOS Security Compliance](/macadmins/macadmins.io/wiki/Open-Source-Tools#macos-security-compliance-project)
     - [macOSLAPS](/macadmins/macadmins.io/wiki/Open-Source-Tools#macoslaps--local-administrator-password-solution-)
     - [MicroMDM](/macadmins/macadmins.io/wiki/Open-Source-Tools#micromdm)
     - [Munki](/macadmins/macadmins.io/wiki/Open-Source-Tools#munki)

@@ -1,0 +1,1 @@
+This resource is maintained by the community and is editable by anyone with a github account.

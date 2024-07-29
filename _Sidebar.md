@@ -1,1 +1,1 @@
-- [Official-MAOS-Applications](/Official-MAOS-Applications)
+- [Official-MAOS-Applications](/macadmins/macadmins.io/wiki/Official-MAOS-Applications)

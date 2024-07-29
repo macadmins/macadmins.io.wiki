@@ -58,6 +58,7 @@
     - [Apparency](/macadmins/macadmins.io/wiki/Vendor-Free-Tools#apparency)
     - [iMazing Profile Editor](/macadmins/macadmins.io/wiki/Vendor-Free-Tools#imazing-profile-editor)
     - [Mac Evaluation Utility (MEU)](/macadmins/macadmins.io/wiki/Vendor-Free-Tools#mac-evaluation-utility--meu-)
+    - [Mactracker](/macadmins/macadmins.io/wiki/Vendor-Free-Tools#mactracker)
     - [Suspicious Package](/macadmins/macadmins.io/wiki/Vendor-Free-Tools#suspicious-package)
   - [Vendor Paid Tools](/macadmins/macadmins.io/wiki/Vendor-Paid-Tools)
     - [Jamf Composer](/macadmins/macadmins.io/wiki/Vendor-Paid-Tools#jamf-composer)

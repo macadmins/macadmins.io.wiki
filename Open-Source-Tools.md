@@ -159,6 +159,13 @@ Script to rebrand Munki's Managed Software Center
 - **Tags:** pkg-creation, branding
 - **URL:** https://github.com/ox-it/munki-rebrand
 
+### MunkiAdmin
+macOS app for managing Munki repositories
+- **License:** MIT license
+- **MacAdmins Slack Channel:** #munkiadmin
+- **Tags:** app-install
+- **URL:** https://github.com/hjuutilainen/munkiadmin
+
 ### MunkiMDM
 Flask app for connecting Munki and MicroMDM
 - **License:** Apache-2.0 license

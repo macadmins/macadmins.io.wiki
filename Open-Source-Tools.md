@@ -8,7 +8,7 @@ Automating packaging and software distribution on macOS.
 ### AutoPkgr
 AutoPkgr is a free Mac app that makes it easy to install and configure AutoPkg.
 - **License:** Apache-2.0 license
-- **MacAdmins Slack Channel:** #null
+- **MacAdmins Slack Channel:** _no direct channel_
 - **Tags:** pkg-creation
 - **URL:** https://github.com/lindegroup/autopkgr
 
@@ -78,7 +78,7 @@ macOS agent used to display custom notifications and alerts to the end user.
 ### Icons
 Icons for macOS is the easiest way to create customized app icons in PNG format for your company’s internal app store. No graphic skills needed.
 - **License:** Apache-2.0 license
-- **MacAdmins Slack Channel:** #null
+- **MacAdmins Slack Channel:** _no direct channel_
 - **Tags:** app-creation
 - **URL:** https://github.com/SAP/macOS-icon-generator
 
@@ -119,7 +119,7 @@ Native macOS application that assists with the Jamf Pro OTA enrollment experienc
 
 ### macLAPS
 LAPS solution for macOS managed with Jamf
-- **License:** null
+- **License:** unspecified
 - **MacAdmins Slack Channel:** #laps
 - **Tags:** laps
 - **URL:** https://github.com/PezzaD84/macLAPS
@@ -169,7 +169,7 @@ Flask app for connecting Munki and MicroMDM
 ### munkipkg
 munkipkg is a tool for building packages in a consistent, repeatable manner from source files and scripts in a project directory.
 - **License:** Apache-2.0 license
-- **MacAdmins Slack Channel:** #null
+- **MacAdmins Slack Channel:** _no direct channel_
 - **Tags:** pkg-creation
 - **URL:** https://github.com/munki/munki-pkg
 
@@ -211,14 +211,14 @@ Integrated Packaging Environment for OS X
 ### Privacy Preferences Policy Control (PPPC) Utility
 PPPC Utility is a macOS (10.15 and newer) application for creating configuration profiles containing the Privacy Preferences Policy Control payload for macOS.
 - **License:** MIT license
-- **MacAdmins Slack Channel:** #null
+- **MacAdmins Slack Channel:** _no direct channel_
 - **Tags:** configprofile-creation
 - **URL:** https://github.com/jamf/PPPC-Utility
 
 ### Privileges
 For Mac users in enterprise environments, this application gives users control over the administration of their machine by elevating their level of access to administrator privileges on macOS. Users can set a timeframe in the application's settings to perform specific tasks, such as installing or removing an application.
 - **License:** Apache-2.0 license
-- **MacAdmins Slack Channel:** #null
+- **MacAdmins Slack Channel:** _no direct channel_
 - **Tags:** security, endpoint-utility, user-interaction
 - **URL:** https://github.com/SAP/macOS-enterprise-privileges
 
@@ -246,7 +246,7 @@ S.U.P.E.R.M.A.N. optimizes the macOS software update experience.
 ### SUS Inspector
 Inspect Apple software update service
 - **License:** Apache-2.0 license
-- **MacAdmins Slack Channel:** #null
+- **MacAdmins Slack Channel:** _no direct channel_
 - **Tags:** os-audit
 - **URL:** https://github.com/hjuutilainen/sus-inspector
 
@@ -260,7 +260,7 @@ A binary authorization and monitoring system for macOS
 ### Script2Pkg
 Script2Pkg is an application for creating payload-free installer packages for macOS.
 - **License:** Apache-2.0 license
-- **MacAdmins Slack Channel:** #null
+- **MacAdmins Slack Channel:** _no direct channel_
 - **Tags:** pkg-creation
 - **URL:** https://github.com/SAP/script-to-package-tool-for-macos
 
@@ -281,7 +281,7 @@ Create user-notifications on macOS with swiftDialog
 ### UpgradeBuddy
 Sample Code for the UpgradeBuddy tooling demos at MDOYVR
 - **License:** MIT-0 license
-- **MacAdmins Slack Channel:** #null
+- **MacAdmins Slack Channel:** _no direct channel_
 - **Tags:** os-install, endpoint-utility
 - **URL:** https://github.com/aws-samples/amazon-upgradebuddy-example
 

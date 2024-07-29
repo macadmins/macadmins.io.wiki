@@ -1,1 +1,3 @@
-- [Official-MAOS-Applications](/macadmins/macadmins.io/wiki/Official-MAOS-Applications)
+- [Home](/macadmins/macadmins.io/wiki)
+- [Macadmin-Tools](/macadmins/macadmins.io/wiki/Macadmin-Tools)
+  - [Official-MAOS-Applications](/macadmins/macadmins.io/wiki/Official-MAOS-Applications)

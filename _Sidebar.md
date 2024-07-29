@@ -42,6 +42,7 @@
     - [NanoMDM](/macadmins/macadmins.io/wiki/Open-Source-Tools#nanomdm)
     - [osquery](/macadmins/macadmins.io/wiki/Open-Source-Tools#osquery)
     - [Packages](/macadmins/macadmins.io/wiki/Open-Source-Tools#packages)
+    - [plistyamlplist](/macadmins/macadmins.io/wiki/Open-Source-Tools#plistyamlplist)
     - [Privacy Preferences Policy Control (PPPC) Utility](/macadmins/macadmins.io/wiki/Open-Source-Tools#privacy-preferences-policy-control--pppc--utility)
     - [Privileges](/macadmins/macadmins.io/wiki/Open-Source-Tools#privileges)
     - [ProfileCreator](/macadmins/macadmins.io/wiki/Open-Source-Tools#profilecreator)

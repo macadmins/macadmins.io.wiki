@@ -68,6 +68,13 @@ Self support apps provided by IT services to end users.
 - **Tags:** self-service, endpoint-utility, user-interaction
 - **URL:** https://github.com/ygini/Hello-IT
 
+### Homebrew
+The missing package manager for macOS (or Linux) 
+- **License:** BSD-2-Clause license
+- **MacAdmins Slack Channel:** #homebrew
+- **Tags:** app-installation
+- **URL:** https://brew.sh/
+
 ### IBM Notifier
 macOS agent used to display custom notifications and alerts to the end user.
 - **License:** Apache-2.0 license

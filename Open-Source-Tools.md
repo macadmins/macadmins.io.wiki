@@ -215,6 +215,13 @@ Integrated Packaging Environment for OS X
 - **Tags:** pkg-creation
 - **URL:** http://s.sudre.free.fr/Software/Packages/about.html
 
+### plistyamlplist
+Utility to convert plist files to yaml files or vice versa 
+- **License:** Apache-2.0 license
+- **MacAdmins Slack Channel:** _no direct channel_
+- **Tags:** dev-utility
+- **URL:** https://github.com/grahampugh/plist-yaml-plist
+
 ### Privacy Preferences Policy Control (PPPC) Utility
 PPPC Utility is a macOS (10.15 and newer) application for creating configuration profiles containing the Privacy Preferences Policy Control payload for macOS.
 - **License:** MIT license

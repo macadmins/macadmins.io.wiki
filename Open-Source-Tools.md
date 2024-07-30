@@ -26,6 +26,13 @@ An SSH tunneling solution for remote Mac-to-Mac connectivity (formerly a Mac-MSP
 - **Tags:** endpoint-utility, remote-access, web-server
 - **URL:** https://github.com/BlueSkyTools/BlueSkyConnect
 
+### Crypt
+Crypt is an authorization plugin that will enforce FileVault 2, and then submit it to an instance of Crypt Server.
+- **License:** Apache-2.0 license
+- **MacAdmins Slack Channel:** #crypt
+- **Tags:** endpoint-utility, security
+- **URL:** https://github.com/grahamgilbert/crypt
+
 ### DEPNotify
 DEPNotify is a small light weight notification app that was designed to let your users know what's going on during a DEP enrollment.
 - **License:** MIT license
@@ -256,6 +263,20 @@ A macOS script to encourage users to restart their workstations
 - **MacAdmins Slack Channel:** #renew
 - **Tags:** self-service, endpoint-utility, user-interaction
 - **URL:** https://github.com/SecondSonConsulting/Renew
+
+### Sal
+Modular reporting for Endpoints
+- **License:** Apache-2.0 license
+- **MacAdmins Slack Channel:** #sal
+- **Tags:** web-server, endpoint-utility, system-audit
+- **URL:** https://github.com/salopensource/sal
+
+### Setup Your Mac
+Setup Your Mac aims to simplify initial device configuration by leveraging swiftDialog and Jamf Pro Policy Custom Events to allow end-users to self-complete Mac setup post-enrollment.
+- **License:** MIT license
+- **MacAdmins Slack Channel:** #setup-your-mac
+- **Tags:** endpoint-utility, self-service
+- **URL:** https://github.com/setup-your-mac/Setup-Your-Mac
 
 ### S.U.P.E.R.M.A.N.
 S.U.P.E.R.M.A.N. optimizes the macOS software update experience.

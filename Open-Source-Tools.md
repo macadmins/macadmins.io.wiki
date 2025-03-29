@@ -159,6 +159,13 @@ Mobile Device Management server
 - **Tags:** mdm-server
 - **URL:** https://github.com/micromdm/micromdm
 
+### mkuser
+Make user accounts for macOS with many advanced options.
+- **License:** MIT license
+- **MacAdmins Slack Channel:** _no direct channel_
+- **Tags:** user-creation
+- **URL:** https://github.com/freegeek-pdx/mkuser
+
 ### Munki
 Managed software installation for macOS
 - **License:** Apache-2.0 license

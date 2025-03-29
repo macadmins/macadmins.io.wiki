@@ -34,6 +34,7 @@
     - [macOS Security Compliance](/macadmins/macadmins.io/wiki/Open-Source-Tools#macos-security-compliance-project)
     - [macOSLAPS](/macadmins/macadmins.io/wiki/Open-Source-Tools#macoslaps--local-administrator-password-solution-)
     - [MicroMDM](/macadmins/macadmins.io/wiki/Open-Source-Tools#micromdm)
+    - [mkuser](/macadmins/macadmins.io/wiki/Open-Source-Tools#mkuser)
     - [Munki](/macadmins/macadmins.io/wiki/Open-Source-Tools#munki)
     - [munki_rebrand](/macadmins/macadmins.io/wiki/Open-Source-Tools#munki-rebrand)
     - [MunkiAdmin](/macadmins/macadmins.io/wiki/Open-Source-Tools#munkiadmin)

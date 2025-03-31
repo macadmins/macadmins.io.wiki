@@ -26,6 +26,13 @@ An SSH tunneling solution for remote Mac-to-Mac connectivity (formerly a Mac-MSP
 - **Tags:** endpoint-utility, remote-access, web-server
 - **URL:** https://github.com/BlueSkyTools/BlueSkyConnect
 
+### cliclick
+macOS CLI tool for emulating mouse and keyboard events
+- **License:** BSD-3-Clause license
+- **MacAdmins Slack Channel:** _no direct channel_
+- **Tags:** dev-utility
+- **URL:** https://github.com/BlueM/cliclick
+
 ### Crypt
 Crypt is an authorization plugin that will enforce FileVault 2, and then submit it to an instance of Crypt Server.
 - **License:** Apache-2.0 license
@@ -242,6 +249,13 @@ NanoMDM is a minimalist Apple MDM server heavily inspired by MicroMDM
 - **MacAdmins Slack Channel:** #nanomdm
 - **Tags:** mdm-server
 - **URL:** https://github.com/micromdm/nanomdm
+
+### openToMoreInfo
+An AppleScript snippet that will launch System Preferences and click the "More Info" button
+- **License:** _none listed_
+- **MacAdmins Slack Channel:** _no direct channel_
+- **Tags:** dev-utility, os-install
+- **URL:** https://github.com/xirianlight/openToMoreInfo
 
 ### osquery
 SQL powered operating system instrumentation, monitoring, and analytics.

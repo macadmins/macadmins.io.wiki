@@ -68,6 +68,13 @@ Open-source platform for IT, security, and infrastructure teams. (Linux, macOS, 
 - **Tags:** endpoint-utility, system-audit, web-server
 - **URL:** https://github.com/fleetdm/fleet
 
+### flog
+A command-line tool for sending log messages to Apple's unified logging system.
+- **License:** MIT license
+- **MacAdmins Slack Channel:** _no direct channel_
+- **Tags:** endpoint-utility, dev-utility
+- **URL:** https://github.com/marcransome/flog
+
 ### Hello-IT
 Self support apps provided by IT services to end users.
 - **License:** BSD-3-Clause license

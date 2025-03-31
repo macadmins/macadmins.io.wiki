@@ -59,6 +59,7 @@
     - [Support App](/macadmins/macadmins.io/wiki/Open-Source-Tools#support-app)
     - [swiftDialog](/macadmins/macadmins.io/wiki/Open-Source-Tools#swiftdialog)
     - [UpgradeBuddy](/macadmins/macadmins.io/wiki/Open-Source-Tools#upgradebuddy)
+    - [utiluti](/macadmins/macadmins.io/wiki/Open-Source-Tools#utiluti)
     - [XCreds](/macadmins/macadmins.io/wiki/Open-Source-Tools#xcreds)
     - [Zentral](/macadmins/macadmins.io/wiki/Open-Source-Tools#zentral)
   - [Vendor Free Tools](/macadmins/macadmins.io/wiki/Vendor-Free-Tools)

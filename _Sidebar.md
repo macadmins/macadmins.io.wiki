@@ -64,6 +64,7 @@
     - [SUS Inspector](/macadmins/macadmins.io/wiki/Open-Source-Tools#sus-inspector)
     - [Support App](/macadmins/macadmins.io/wiki/Open-Source-Tools#support-app)
     - [swiftDialog](/macadmins/macadmins.io/wiki/Open-Source-Tools#swiftdialog)
+    - [UnActivationLock](/macadmins/macadmins.io/wiki/Open-Source-Tools#unactivationlock)
     - [UpgradeBuddy](/macadmins/macadmins.io/wiki/Open-Source-Tools#upgradebuddy)
     - [utiluti](/macadmins/macadmins.io/wiki/Open-Source-Tools#utiluti)
     - [XCreds](/macadmins/macadmins.io/wiki/Open-Source-Tools#xcreds)

@@ -163,7 +163,7 @@ Mobile Device Management server
 Make user accounts for macOS with many advanced options.
 - **License:** MIT license
 - **MacAdmins Slack Channel:** _no direct channel_
-- **Tags:** user-creation
+- **Tags:** endpoint-utility, user-creation
 - **URL:** https://github.com/freegeek-pdx/mkuser
 
 ### Munki
@@ -333,6 +333,13 @@ Sample Code for the UpgradeBuddy tooling demos at MDOYVR
 - **MacAdmins Slack Channel:** _no direct channel_
 - **Tags:** os-install, endpoint-utility
 - **URL:** https://github.com/aws-samples/amazon-upgradebuddy-example
+
+### utiluti
+A macOS command-line to work with default apps
+- **License:** Apache-2.0 license
+- **MacAdmins Slack Channel:** _no direct channel_
+- **Tags:** endpoint-utility, ui-customization
+- **URL:** https://github.com/scriptingosx/utiluti
 
 ### XCreds
 Open Source Project for Syncing IdP password with macOS login password

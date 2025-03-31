@@ -250,6 +250,13 @@ Integrated Packaging Environment for OS X
 - **Tags:** pkg-creation
 - **URL:** http://s.sudre.free.fr/Software/Packages/about.html
 
+### Platypus
+Create native Mac applications from command line scripts.
+- **License:** BSD-3-Clause license
+- **MacAdmins Slack Channel:** _no direct channel_
+- **Tags:** app-creation
+- **URL:** https://github.com/sveinbjornt/Platypus
+
 ### plistyamlplist
 Utility to convert plist files to yaml files or vice versa 
 - **License:** Apache-2.0 license

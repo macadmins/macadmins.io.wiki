@@ -21,6 +21,7 @@
     - [dockutil](/macadmins/macadmins.io/wiki/Open-Source-Tools#dockutil)
     - [erase-install](/macadmins/macadmins.io/wiki/Open-Source-Tools#erase-install)
     - [Fleet](/macadmins/macadmins.io/wiki/Open-Source-Tools#fleet)
+    - [flog](/macadmins/macadmins.io/wiki/Open-Source-Tools#flog)
     - [Hello-IT](/macadmins/macadmins.io/wiki/Open-Source-Tools#hello-it)
     - [Homebrew](/macadmins/macadmins.io/wiki/Open-Source-Tools#homebrew)
     - [IBM Notifier](/macadmins/macadmins.io/wiki/Open-Source-Tools#ibm-notifier)

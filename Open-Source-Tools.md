@@ -292,12 +292,19 @@ Modular reporting for Endpoints
 - **Tags:** web-server, endpoint-utility, system-audit
 - **URL:** https://github.com/salopensource/sal
 
+### Santa
+A binary authorization and monitoring system for macOS
+- **License:** Apache-2.0 license
+- **MacAdmins Slack Channel:** #santa
+- **Tags:** endpoint-utility, security
+- **URL:** https://github.com/northpolesec/santa
+
 ### Script2Pkg
 Script2Pkg is an application for creating payload-free installer packages for macOS.
 - **License:** Apache-2.0 license
 - **MacAdmins Slack Channel:** _no direct channel_
-- **Tags:** web-server, endpoint-utility, system-audit
-- **URL:** https://github.com/salopensource/sal
+- **Tags:** pkg-creation
+- **URL:** https://github.com/SAP/script-to-package-tool-for-macos
 
 ### Setup Your Mac
 Setup Your Mac aims to simplify initial device configuration by leveraging swiftDialog and Jamf Pro Policy Custom Events to allow end-users to self-complete Mac setup post-enrollment.
@@ -319,20 +326,6 @@ Inspect Apple software update service
 - **MacAdmins Slack Channel:** _no direct channel_
 - **Tags:** os-audit
 - **URL:** https://github.com/hjuutilainen/sus-inspector
-
-### Santa
-A binary authorization and monitoring system for macOS
-- **License:** Apache-2.0 license
-- **MacAdmins Slack Channel:** #santa
-- **Tags:** endpoint-utility, security
-- **URL:** https://github.com/google/santa
-
-### Script2Pkg
-Script2Pkg is an application for creating payload-free installer packages for macOS.
-- **License:** Apache-2.0 license
-- **MacAdmins Slack Channel:** _no direct channel_
-- **Tags:** pkg-creation
-- **URL:** https://github.com/SAP/script-to-package-tool-for-macos
 
 ### Support App
 The Support App is developed by Root3, specialized in managing Apple devices. Root3 offers consultancy and support for organizations to get the most out of their Apple devices and is based in The Netherlands (Halfweg).

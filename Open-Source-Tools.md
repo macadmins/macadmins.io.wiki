@@ -110,6 +110,13 @@ Installation script to deploy standard software on Macs
 - **Tags:** app-install
 - **URL:** https://github.com/Installomator/Installomator
 
+### IPSW Updater
+IPSW Updater batch downloads all the latest IPSW Firmware files from Apple and places them in the correct iTunes Software Updates or Apple Configurator Firmware folders, and can be set to run automatically at a scheduled time so that all of your IPSW Firmware files will always be kept up-to-date.
+- **License:** MIT license
+- **MacAdmins Slack Channel:** _no direct channel_
+- **Tags:** os-install
+- **URL:** https://github.com/freegeek-pdx/IPSW-Updater
+
 ### Low Profile
 A Mac utility to help inspect Apple Configuration Profile payloads.
 - **License:** MIT license

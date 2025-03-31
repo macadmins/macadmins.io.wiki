@@ -369,6 +369,13 @@ Create user-notifications on macOS with swiftDialog
 - **Tags:** endpoint-utility, user-interaction
 - **URL:** https://github.com/swiftDialog/swiftDialog
 
+### UnActivationLock
+A tool for ensuring user-based activation lock remains off.
+- **License:** Apache-2.0 license
+- **MacAdmins Slack Channel:** _no direct channel_
+- **Tags:** endpoint-utility, security
+- **URL:** https://github.com/bvanpeski/unActivationLock
+
 ### UpgradeBuddy
 Sample Code for the UpgradeBuddy tooling demos at MDOYVR
 - **License:** MIT-0 license

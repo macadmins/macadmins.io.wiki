@@ -166,19 +166,19 @@ Mobile Device Management server
 - **Tags:** mdm-server
 - **URL:** https://github.com/micromdm/micromdm
 
-### mkuser
-Make user accounts for macOS with many advanced options.
-- **License:** MIT license
-- **MacAdmins Slack Channel:** _no direct channel_
-- **Tags:** endpoint-utility, user-creation
-- **URL:** https://github.com/freegeek-pdx/mkuser
-
 ### MOFA
 A collection of tools, scripts, and resources for macAdmins to manage and deploy Microsoft updates on macOS, including patches for Office, Teams, and other Microsoft software
 - **License:** MIT license
 - **MacAdmins Slack Channel:** _no direct channel_
 - **Tags:** configprofile-creation, endpoint-utility, microsoft-office
 - **URL:** https://github.com/cocopuff2u/MOFA
+
+### mkuser
+Make user accounts for macOS with many advanced options.
+- **License:** MIT license
+- **MacAdmins Slack Channel:** _no direct channel_
+- **Tags:** endpoint-utility, user-creation
+- **URL:** https://github.com/freegeek-pdx/mkuser
 
 ### Munki
 Managed software installation for macOS
@@ -289,6 +289,13 @@ A macOS script to encourage users to restart their workstations
 Modular reporting for Endpoints
 - **License:** Apache-2.0 license
 - **MacAdmins Slack Channel:** #sal
+- **Tags:** web-server, endpoint-utility, system-audit
+- **URL:** https://github.com/salopensource/sal
+
+### Script2Pkg
+Script2Pkg is an application for creating payload-free installer packages for macOS.
+- **License:** Apache-2.0 license
+- **MacAdmins Slack Channel:** _no direct channel_
 - **Tags:** web-server, endpoint-utility, system-audit
 - **URL:** https://github.com/salopensource/sal
 

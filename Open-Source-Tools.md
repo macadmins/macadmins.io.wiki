@@ -166,6 +166,13 @@ Make user accounts for macOS with many advanced options.
 - **Tags:** endpoint-utility, user-creation
 - **URL:** https://github.com/freegeek-pdx/mkuser
 
+### MOFA
+A collection of tools, scripts, and resources for macAdmins to manage and deploy Microsoft updates on macOS, including patches for Office, Teams, and other Microsoft software
+- **License:** MIT license
+- **MacAdmins Slack Channel:** _no direct channel_
+- **Tags:** configprofile-creation, endpoint-utility, microsoft-office
+- **URL:** https://github.com/cocopuff2u/MOFA
+
 ### Munki
 Managed software installation for macOS
 - **License:** Apache-2.0 license

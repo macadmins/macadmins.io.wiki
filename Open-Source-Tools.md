@@ -12,6 +12,13 @@ AutoPkgr is a free Mac app that makes it easy to install and configure AutoPkg.
 - **Tags:** pkg-creation
 - **URL:** https://github.com/lindegroup/autopkgr
 
+### AWS CLI Gateway
+A Swift application for AWS CLI SSO profile management ran in the macOS menubar. 
+- **License:** Apache-2.0 license
+- **MacAdmins Slack Channel:** _no direct channel_
+- **Tags:** endpoint-utility, security
+- **URL:** https://github.com/notyouritguru/aws-cli-gateway
+
 ### Baseline
 An MDM agnostic zero touch solution for macOS
 - **License:** MIT license

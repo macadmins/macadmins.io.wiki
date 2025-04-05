@@ -13,6 +13,7 @@
   - [Open Source Tools](/macadmins/macadmins.io/wiki/Open-Source-Tools)
     - [AutoPkg](/macadmins/macadmins.io/wiki/Open-Source-Tools#autopkg)
     - [AutoPkgr](/macadmins/macadmins.io/wiki/Open-Source-Tools#autopkgr)
+    - [AWS CLI Gateway](/macadmins/macadmins.io/wiki/Open-Source-Tools#aws-cli-gateway)
     - [Baseline](/macadmins/macadmins.io/wiki/Open-Source-Tools#baseline)
     - [BlueSky](/macadmins/macadmins.io/wiki/Open-Source-Tools#bluesky)
     - [cliclick](/macadmins/macadmins.io/wiki/Open-Source-Tools#cliclick)

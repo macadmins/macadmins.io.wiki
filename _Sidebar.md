@@ -30,6 +30,7 @@
     - [Icons](/macadmins/macadmins.io/wiki/Open-Source-Tools#icons)
     - [Installomator](/macadmins/macadmins.io/wiki/Open-Source-Tools#installomator)
     - [IPSW Updater](/macadmins/macadmins.io/wiki/Open-Source-Tools#ipsw-updater)
+    - [JPass](/macadmins/macadmins.io/wiki/Open-Source-Tools#jpass)
     - [Low Profile](/macadmins/macadmins.io/wiki/Open-Source-Tools#low-profile)
     - [MIST](/macadmins/macadmins.io/wiki/Open-Source-Tools#mist---macos-installer-super-tool)
     - [MLAPS](/macadmins/macadmins.io/wiki/Open-Source-Tools#mlaps---macos-local-admin-password-solution)

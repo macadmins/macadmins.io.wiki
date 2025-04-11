@@ -131,6 +131,13 @@ IPSW Updater batch downloads all the latest IPSW Firmware files from Apple and p
 - **Tags:** os-install
 - **URL:** https://github.com/freegeek-pdx/IPSW-Updater
 
+### jpass
+JPass is a Swift-based CLI tool that makes managing Jamf Pro's LAPS fast, secure, and scriptable. Effortlessly retrieve, set, or rotate local admin passwords — all from your terminal.
+- **License:** MIT license
+- **MacAdmins Slack Channel:** _no direct channel_
+- **Tags:** laps
+- **URL:** https://github.com/manicmachine/jpass
+
 ### Low Profile
 A Mac utility to help inspect Apple Configuration Profile payloads.
 - **License:** MIT license

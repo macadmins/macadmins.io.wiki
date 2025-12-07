@@ -138,7 +138,7 @@ A Mac utility to help inspect Apple Configuration Profile payloads.
 
 ### Mac Health Check
 A practical and user-friendly approach to surfacing Mac compliance information directly to end-users via your MDM's Self Service
-- **License:** unspecified
+- **License:** MIT license
 - **MacAdmins Slack Channel:** #mac-health-check
 - **URL:** https://github.com/dan-snelson/Mac-Health-Check
 

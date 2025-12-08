@@ -1,4 +1,4 @@
-* [Cafafe](https://github.com/macadmins/carafe) - Carafe is a (fancy) wrapper for Homebrew
+* [Carafe](https://github.com/macadmins/carafe) - Carafe is a (fancy) wrapper for Homebrew
 * [default-browser](https://github.com/macadmins/default-browser) - A command line utility for setting the default browser for a user on macOS
 * [Escrow Buddy](https://github.com/macadmins/escrow-buddy) - A macOS authorization plugin that helps MDM administrators ensure valid FileVault keys are escrowed for all their Macs.
 * [InstallApplications](https://github.com/macadmins/installapplications) - A tool for dynamically using installapplication

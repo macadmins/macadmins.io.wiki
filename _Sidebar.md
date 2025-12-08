@@ -1,7 +1,7 @@
 - [Home](/macadmins/macadmins.io/wiki)
 - [Macadmin Tools](/macadmins/macadmins.io/wiki/Macadmin-Tools)
   - [Official MAOS Applications](/macadmins/macadmins.io/wiki/Official-MAOS-Applications)
-    - [Cafafe](https://github.com/macadmins/carafe)
+    - [Carafe](https://github.com/macadmins/carafe)
     - [default-browser](https://github.com/macadmins/default-browser)
     - [Escrow Buddy](https://github.com/macadmins/escrow-buddy)
     - [InstallApplications](https://github.com/macadmins/installapplications)

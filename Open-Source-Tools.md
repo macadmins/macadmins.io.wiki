@@ -1,3 +1,9 @@
+### Air Drop Assistant
+Air Drop Assistant (ADA) gives you more control over airdrop's settings.
+- **License:** MIT license
+- **MacAdmins Slack Channel:** _no direct channel_
+- **URL:** https://github.com/boberito/AirDropAssistant
+
 ### Apple Screenshots for Admins
 Apple Screenshots for Admins
 - **License:** unspecified
@@ -381,6 +387,12 @@ Create user-notifications on macOS with swiftDialog
 - **License:** MIT license
 - **MacAdmins Slack Channel:** #swiftdialog
 - **URL:** https://github.com/swiftDialog/swiftDialog
+
+### swift-prefs
+Some tools to work with macOS preferences/defaults/settings 
+- **License:** Apache-2.0 license
+- **MacAdmins Slack Channel:** _no direct channel_
+- **URL:** https://github.com/scriptingosx/swift-prefs
 
 ### UnActivationLock
 A tool for ensuring user-based activation lock remains off.

@@ -34,6 +34,12 @@ An SSH tunneling solution for remote Mac-to-Mac connectivity (formerly a Mac-MSP
 - **MacAdmins Slack Channel:** #bluesky
 - **URL:** https://github.com/BlueSkyTools/BlueSkyConnect
 
+### BrowserConfigEditor
+BrowserConfigEditor is a macOS application that simplifies the creation and editing of browser policy configurations (MDM/management plists) for enterprise browser deployments. Instead of manually editing property list files, you can use a graphical interface to configure browser policies and export them in various formats for deployment.
+- **License:** MIT license
+- **MacAdmins Slack Channel:** _no direct channel_
+- **URL:** https://github.com/gilburns/BrowserConfigEditor
+
 ### cliclick
 macOS CLI tool for emulating mouse and keyboard events
 - **License:** BSD-3-Clause license
@@ -363,6 +369,12 @@ The Support App is developed by Root3, specialized in managing Apple devices. Ro
 - **License:** MIT license
 - **MacAdmins Slack Channel:** #support-app
 - **URL:** https://github.com/root3nl/SupportApp
+
+### swefaults
+My swift version of the defaults command.
+- **License:** The Unlicense
+- **MacAdmins Slack Channel:** _no direct channel_
+- **URL:** https://github.com/boberito/swefaults
 
 ### swiftDialog
 Create user-notifications on macOS with swiftDialog

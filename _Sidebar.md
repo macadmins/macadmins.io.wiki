@@ -74,6 +74,7 @@
     - [Script2Pkg](/macadmins/macadmins.io/wiki/Open-Source-Tools#script2pkg)
     - [Setup Your Mac](/macadmins/macadmins.io/wiki/Open-Source-Tools#setup-your-mac)
     - [Sidebar Editor](/macadmins/macadmins.io/wiki/Open-Source-Tools#sidebar-editor)
+    - [SOFA Bot](/macadmins/macadmins.io/wiki/Open-Source-Tools#sofa-bot)
     - [S.U.P.E.R.M.A.N.](/macadmins/macadmins.io/wiki/Open-Source-Tools#superman)
     - [SUS Inspector](/macadmins/macadmins.io/wiki/Open-Source-Tools#sus-inspector)
     - [Support App](/macadmins/macadmins.io/wiki/Open-Source-Tools#support-app)

@@ -358,6 +358,12 @@ sbedit is a command line tool which can list and manipulate the favorite items s
 - **MacAdmins Slack Channel:** _no direct channel_
 - **URL:** https://github.com/fabienconus/sidebar-editor
 
+### SOFA Bot
+A serverless bot that monitors Apple security updates (SOFA feed) and posts critical alerts to Google Chat. Runs entirely on GitHub Actions.
+- **License:** MIT license
+- **MacAdmins Slack Channel:** _no direct channel_
+- **URL:** https://github.com/chrisglaske/SOFA-Bot
+
 ### S.U.P.E.R.M.A.N.
 S.U.P.E.R.M.A.N. optimizes the macOS software update experience.
 - **License:** Apache-2.0 license

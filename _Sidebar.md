@@ -64,6 +64,8 @@
     - [Platypus](/macadmins/macadmins.io/wiki/Open-Source-Tools#platypus)
     - [plistyamlplist](/macadmins/macadmins.io/wiki/Open-Source-Tools#plistyamlplist)
     - [PPPC Utility](/macadmins/macadmins.io/wiki/Open-Source-Tools#privacy-preferences-policy-control--pppc--utility)
+    - [Prefsniff](/macadmins/macadmins.io/wiki/Open-Source-Tools#prefsniff)
+    - [PrefWatch](/macadmins/macadmins.io/wiki/Open-Source-Tools#prefwatch)
     - [Privileges](/macadmins/macadmins.io/wiki/Open-Source-Tools#privileges)
     - [ProfileCreator](/macadmins/macadmins.io/wiki/Open-Source-Tools#profilecreator)
     - [Recipe Robot](/macadmins/macadmins.io/wiki/Open-Source-Tools#recipe-robot)

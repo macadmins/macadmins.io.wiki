@@ -352,6 +352,12 @@ Simple smartcard Menu item
 - **MacAdmins Slack Channel:** _no direct channel_
 - **URL:** https://github.com/boberito/sc_menu
 
+### ScreenNudge
+A tool for prompting users to approve Screen Recording on macOS
+- **License:** Apache-2.0 license
+- **MacAdmins Slack Channel:** _no direct channel_
+- **URL:** https://github.com/bvanpeski/ScreenNudge
+
 ### Script2Pkg
 Script2Pkg is an application for creating payload-free installer packages for macOS.
 - **License:** Apache-2.0 license

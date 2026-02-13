@@ -292,6 +292,18 @@ Utility to convert plist files to yaml files or vice versa
 - **MacAdmins Slack Channel:** _no direct channel_
 - **URL:** https://github.com/grahampugh/plist-yaml-plist
 
+### Prefsniff
+A utility to sniff preferences changes to macOS plist files
+- **License:** MIT license
+- **MacAdmins Slack Channel:** _no direct channel_
+- **URL:** hhttps://github.com/zcutlip/prefsniff
+
+### PrefWatch
+Making macOS preference management easy for admins and tinkerers — real-time monitoring with ready-to-use commands.
+- **License:** MIT license
+- **MacAdmins Slack Channel:** _no direct channel_
+- **URL:** https://github.com/Gill0o/PrefWatch
+
 ### Privacy Preferences Policy Control (PPPC) Utility
 PPPC Utility is a macOS (10.15 and newer) application for creating configuration profiles containing the Privacy Preferences Policy Control payload for macOS.
 - **License:** MIT license

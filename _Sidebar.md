@@ -73,6 +73,7 @@
     - [Sal](/macadmins/macadmins.io/wiki/Open-Source-Tools#sal)
     - [Santa](/macadmins/macadmins.io/wiki/Open-Source-Tools#santa)
     - [SC Menu](/macadmins/macadmins.io/wiki/Open-Source-Tools#sc-menu)
+    - [ScreenNudge](/macadmins/macadmins.io/wiki/Open-Source-Tools#screennudge)
     - [Script2Pkg](/macadmins/macadmins.io/wiki/Open-Source-Tools#script2pkg)
     - [Setup Your Mac](/macadmins/macadmins.io/wiki/Open-Source-Tools#setup-your-mac)
     - [Sidebar Editor](/macadmins/macadmins.io/wiki/Open-Source-Tools#sidebar-editor)

@@ -296,7 +296,7 @@ Utility to convert plist files to yaml files or vice versa
 A utility to sniff preferences changes to macOS plist files
 - **License:** MIT license
 - **MacAdmins Slack Channel:** _no direct channel_
-- **URL:** hhttps://github.com/zcutlip/prefsniff
+- **URL:** https://github.com/zcutlip/prefsniff
 
 ### PrefWatch
 Making macOS preference management easy for admins and tinkerers — real-time monitoring with ready-to-use commands.

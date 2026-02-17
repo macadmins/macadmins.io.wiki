@@ -47,6 +47,7 @@ An SSH tunneling solution for remote Mac-to-Mac connectivity (formerly a Mac-MSP
 - **URL:** https://github.com/BlueSkyTools/BlueSkyConnect
 
 ### Bootstrap Buddy
+###### fork of [macadmins/escrow-buddy](https://github.com/macadmins/escrow-buddy)
 macOS authorization plugin that helps MDM administrators ensure valid Bootstrap Tokens are escrowed for all their Macs.
 - **License:** Apache-2.0 license
 - **MacAdmins Slack Channel:** _no direct channel_

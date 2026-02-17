@@ -1,3 +1,9 @@
+### Add2ABM
+macOS script to re-trigger Setup Assistant for ABM/ASM enrollment without wiping the device.
+- **License:** Apache-2.0 license
+- **MacAdmins Slack Channel:** _no direct channel_
+- **URL:** https://github.com/Inetum-Poland/add2abm
+
 ### Air Drop Assistant
 Air Drop Assistant (ADA) gives you more control over airdrop's settings.
 - **License:** MIT license
@@ -285,6 +291,12 @@ Create native Mac applications from command line scripts.
 - **License:** BSD-3-Clause license
 - **MacAdmins Slack Channel:** _no direct channel_
 - **URL:** https://github.com/sveinbjornt/Platypus
+
+### PlistWatch
+PlistWatch monitors real-time changes to plist files on your system. It outputs a defaults command to recreate that change.
+- **License:** MIT license
+- **MacAdmins Slack Channel:** _no direct channel_
+- **URL:** https://github.com/catilac/plistwatch
 
 ### plistyamlplist
 Utility to convert plist files to yaml files or vice versa 

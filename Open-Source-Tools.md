@@ -50,7 +50,7 @@ An SSH tunneling solution for remote Mac-to-Mac connectivity (formerly a Mac-MSP
 macOS authorization plugin that helps MDM administrators ensure valid Bootstrap Tokens are escrowed for all their Macs.
 - **License:** Apache-2.0 license
 - **MacAdmins Slack Channel:** _no direct channel_
-- **URL:** hhttps://github.com/Inetum-Poland/bootstrap-buddy
+- **URL:** https://github.com/Inetum-Poland/bootstrap-buddy
 
 ### BrowserConfigEditor
 BrowserConfigEditor is a macOS application that simplifies the creation and editing of browser policy configurations (MDM/management plists) for enterprise browser deployments. Instead of manually editing property list files, you can use a graphical interface to configure browser policies and export them in various formats for deployment.

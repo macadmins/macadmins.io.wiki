@@ -23,6 +23,7 @@
     - [Baseline](/macadmins/macadmins.io/wiki/Open-Source-Tools#baseline)
     - [BlueSky](/macadmins/macadmins.io/wiki/Open-Source-Tools#bluesky)
     - [Bootstrap Buddy](/macadmins/macadmins.io/wiki/Open-Source-Tools#bootstrap-buddy)
+    - [Brewy](/macadmins/macadmins.io/wiki/Open-Source-Tools#brewy)
     - [BrowserConfigEditor](/macadmins/macadmins.io/wiki/Open-Source-Tools#browserconfigeditor)
     - [cliclick](/macadmins/macadmins.io/wiki/Open-Source-Tools#cliclick)
     - [Crypt](/macadmins/macadmins.io/wiki/Open-Source-Tools#crypt)

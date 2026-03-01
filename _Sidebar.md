@@ -92,6 +92,7 @@
     - [UnActivationLock](/macadmins/macadmins.io/wiki/Open-Source-Tools#unactivationlock)
     - [UpgradeBuddy](/macadmins/macadmins.io/wiki/Open-Source-Tools#upgradebuddy)
     - [utiluti](/macadmins/macadmins.io/wiki/Open-Source-Tools#utiluti)
+    - [VS Code Plist Highlighting](/macadmins/macadmins.io/wiki/Open-Source-Tools#vs-code-property-list-syntax-highlighting)
     - [Wandra](/macadmins/macadmins.io/wiki/Open-Source-Tools#wandra)
     - [XCreds](/macadmins/macadmins.io/wiki/Open-Source-Tools#xcreds)
     - [Zentral](/macadmins/macadmins.io/wiki/Open-Source-Tools#zentral)

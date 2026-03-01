@@ -467,6 +467,12 @@ A macOS command-line to work with default apps
 - **MacAdmins Slack Channel:** _no direct channel_
 - **URL:** https://github.com/scriptingosx/utiluti
 
+### VS Code Property List Syntax Highlighting
+Property List syntax highlighting for VS Code 
+- **License:** MIT license
+- **MacAdmins Slack Channel:** _no direct channel_
+- **URL:** https://github.com/lukecharters/vscode-plist-syntax-highlighting
+
 ### Wandra
 Simple Wi-Fi analyzer for macOS 
 - **License:** MIT license

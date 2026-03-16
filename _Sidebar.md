@@ -10,6 +10,7 @@
     - [Nudge](https://github.com/macadmins/nudge)
     - [osquery-extension](https://github.com/macadmins/osquery-extension)
     - [Outset](https://github.com/macadmins/outset)
+    - [Pique](https://github.com/macadmins/pique)
     - [SOFA](https://sofa.macadmins.io)
     - [SupportCompanion](https://github.com/macadmins/SupportCompanion)
     - [UMAD](https://github.com/macadmins/umad)

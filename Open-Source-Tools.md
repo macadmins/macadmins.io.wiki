@@ -34,6 +34,12 @@ A Swift application for AWS CLI SSO profile management ran in the macOS menubar.
 - **MacAdmins Slack Channel:** _no direct channel_
 - **URL:** https://github.com/notyouritguru/aws-cli-gateway
 
+### axm2snipe
+Sync devices from Apple Business Manager (ABM) and Apple School Manager (ASM) into Snipe-IT asset management
+- **License:** MIT license
+- **MacAdmins Slack Channel:** _no direct channel_
+- **URL:** https://github.com/CampusTech/axm2snipe
+
 ### Baseline
 An MDM agnostic zero touch solution for macOS
 - **License:** MIT license
@@ -166,6 +172,12 @@ JPass is a Swift-based CLI tool that makes managing Jamf Pro's LAPS fast, secure
 - **License:** MIT license
 - **MacAdmins Slack Channel:** _no direct channel_
 - **URL:** https://github.com/manicmachine/jpass
+
+### Logger Utility
+Native macOS log viewer with one-click AI lookup and visual filtering
+- **License:** MIT license
+- **MacAdmins Slack Channel:** _no direct channel_
+- **URL:** https://github.com/houstontxguy/Logger-Utility
 
 ### Low Profile
 A Mac utility to help inspect Apple Configuration Profile payloads.
